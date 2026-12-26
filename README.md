@@ -1,6 +1,8 @@
 # Jane English
 
 [**下载 Android 安装包 · v1.0**](https://github.com/jane2english/liulishuo/releases/download/v1.0/liulishuo-1.0.apk)
+<img src="./lesson-preview.jpg" alt="不同职业的基本信息" width="360">
+
 
 适用于 Android 8.0 及以上版本。安装包约 742 MB，内含音频、图片和视频，建议使用 Wi-Fi 下载。
 
